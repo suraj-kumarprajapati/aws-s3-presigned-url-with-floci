@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "S3 Presigned URL Tester",
+  "version": "1.0.0",
+  "description": "Test S3 presigned URL downloads",
+  "permissions": ["sidePanel", "downloads"],
+  "host_permissions": ["http://localhost:4566/*", "http://localhost:5500/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "S3 Download Tester"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "commands": {
+    "open-side-panel": {
+      "suggested_key": {
+        "default": "Alt+Shift+S",
+        "mac": "Command+Shift+S"
+      },
+      "description": "Open S3 side panel"
+    }
+  }
+}

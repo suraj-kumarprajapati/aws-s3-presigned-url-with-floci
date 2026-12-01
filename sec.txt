@@ -1,0 +1,38 @@
+export AWS_ACCESS_KEY_ID=test
+export AWS_SECRET_ACCESS_KEY=test
+export AWS_DEFAULT_REGION=ap-south-1
+
+aws s3 ls --endpoint-url=http://localhost:4566
+
+aws s3 mb s3://my-test-bucket \
+  --endpoint-url=http://localhost:4566
+
+  curl http://localhost:4566/_floci/info
+
+  aws s3 mb s3://my-test-bucket \
+  --endpoint-url=http://localhost:4566 \
+  --region us-east-1
+
+
+
+aws --endpoint-url=http://localhost:4566 \
+s3api put-bucket-cors \
+--bucket my-test-bucket \
+--cors-configuration file://cors.json
+
+
+
+
+
+
+  "CORSRules": [
+    {
+      "AllowedOrigins": ["*"],
+      "AllowedMethods": ["GET", "PUT", "POST", "DELETE"],
+      "AllowedHeaders": ["*"],
+      "ExposeHeaders": [
+        "ETag"
+      ],
+      "MaxAgeSeconds": 3600
+    }
+  ]
