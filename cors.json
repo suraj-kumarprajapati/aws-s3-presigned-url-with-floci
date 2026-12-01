@@ -4,7 +4,7 @@
       "AllowedOrigins": ["*"],
       "AllowedMethods": ["GET", "PUT", "POST", "DELETE"],
       "AllowedHeaders": ["*"],
-      "ExposeHeaders": ["ETag"],
+      "ExposeHeaders": ["ETag", "Content-Length", "Content-Type", "Content-Disposition"],
       "MaxAgeSeconds": 3600
     }
   ]
